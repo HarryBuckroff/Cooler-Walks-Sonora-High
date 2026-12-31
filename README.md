@@ -50,7 +50,7 @@ I chose these streets from the map and from what I have seen as someone who know
 
 **5. Measuring the corridors.** In QGIS, I drew a buffer of 25 m (82 ft) on each side of each corridor. I counted canopy 3 m (about 10 ft) or taller as tree cover, then used Zonal Statistics to find the percent covered. This wider distance also includes trees set back from the street.
 
-![QGIS view of the corridor buffers around Sonora High School, drawn over tree canopy](method_buffer_south_palm.png)
+<img src="method_buffer_south_palm.png" alt="QGIS view of the corridor buffers around Sonora High School, drawn over tree canopy" width="550">
 
 *How I measured: the dark outlines are the 25 m buffers around each corridor, and green shows tree canopy (darker green is taller). Canopy: Meta & World Resources Institute, High Resolution Canopy Height Maps v2 (imagery 2020), CC BY 4.0. Streets: © OpenStreetMap contributors, ODbL. Basemap: OpenFreeMap © OpenMapTiles, data from OpenStreetMap.*
 
