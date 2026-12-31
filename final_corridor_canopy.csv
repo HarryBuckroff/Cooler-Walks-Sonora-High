@@ -1,0 +1,6 @@
+corridor,length_mi,canopy_pixels,total_pixels,canopy_pct_25m_buffer,shown_in_chart
+East Lambert Road,0.600,2054,35566,5.78,yes
+East La Habra Boulevard,0.679,4490,40042,11.21,yes
+Palm Street south of East Lambert Road,0.092,814,6641,12.26,no
+North Palm Street north of East La Habra Boulevard,0.129,1160,8741,13.27,no
+South Palm Street,0.501,4523,29932,15.11,yes
