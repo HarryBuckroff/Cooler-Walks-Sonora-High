@@ -2,7 +2,7 @@
 **South Palm Street is the first priority for shade trees. It runs along the school front, and tree canopy covers only 0.6% of the area within 30 ft of its centerline.**
 
 
-![Map of tree canopy near Sonora High School](cooler_walks_final_map.png)
+<img src="cooler_walks_final_map.png" alt="Map of tree canopy near Sonora High School" width="700">
 
 ## Which streets near Sonora High School need shade trees first?
 
@@ -16,15 +16,15 @@
 
 ### What the streets look like
 
-![South Palm Street in front of Sonora High School, lined with tall palms](photo_south_palm.jpg)
+<img src="photo_south_palm.jpg" alt="South Palm Street in front of Sonora High School, lined with tall palms" width="550">
 
 *1. South Palm Street, along the school front. The tall palms give people walking very little shade.*
 
-![Wide intersection at Lambert Road with little shade on the corners](photo_lambert.jpg)
+<img src="photo_lambert.jpg" alt="Wide intersection at Lambert Road with little shade on the corners" width="550">
 
 *2. Lambert Road at Palm Street. The street is wide, and there is little shade on the corners where students wait to cross.*
 
-![Corner of Palm Street and La Habra Boulevard with palms and yellow crosswalks](photo_la_habra_blvd.jpg)
+<img src="photo_la_habra_blvd.jpg" alt="Corner of Palm Street and La Habra Boulevard with palms and yellow crosswalks" width="550">
 
 *3. La Habra Boulevard at Palm Street. There are palms near the corner, but they give little shade to students waiting on the sidewalk.*
 
